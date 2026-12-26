@@ -12,6 +12,7 @@
 #define NANOPRINTF_USE_BINARY_FORMAT_SPECIFIERS        0  // %b (great for registers)
 #define NANOPRINTF_USE_WRITEBACK_FORMAT_SPECIFIERS     0  // %n
 #define NANOPRINTF_USE_ALT_FORM_FLAG                   0  // %#x
-// #define NANOPRINTF_USE_FLOAT_SINGLE_PRECISION 1
+
+
 #include "nanoprintf.h"
 #endif

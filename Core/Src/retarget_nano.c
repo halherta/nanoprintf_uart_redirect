@@ -1,14 +1,12 @@
 #include <stdarg.h>
 #include <stdint.h>
 
-#include "usart.h"   // CubeMX-generated: declares extern UART_HandleTypeDef huart2
+#include "usart.h"   // CubeMX-generated: declares extern UART_HandleTypeDef hlpuart1;
 
 #define NANOPRINTF_IMPLEMENTATION
 #include "npf_config.h"
 
 #define TX_CHUNK 64
-
-extern UART_HandleTypeDef hlpuart1;
 
 
 /* Per-call context: each printf() gets its own small buffer on the stack,
